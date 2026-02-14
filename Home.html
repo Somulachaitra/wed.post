@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Psychology of Human</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="Home.css">
+
+    <!-- CDNs -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Logos.</div>
+        <div class="nav-links">
+            <a href="#intro">Intro</a>
+            <a href="#theories-pin">Theories</a>
+            <a href="#author">Author</a>
+            <a href="contact.html" class="contact-btn">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <p class="overline">Weekly Update / Saturday</p>
+                <h1 class="hero-title">
+                    <span class="line">The</span>
+                    <span class="line">Psychology</span>
+                    <span class="line">of Human</span>
+                </h1>
+                <div class="scroll-indicator">
+                    <span>Scroll to explore</span>
+                    <div class="line-down"></div>
+                </div>
+            </div>
+            <div class="hero-bg-accent"></div>
+        </section>
+
+        <!-- INTRO SECTION -->
+        <section class="intro" id="intro">
+            <div class="container">
+                <div class="intro-header">
+                    <h2>Day 01</h2>
+                    <h3>Introduction to the Mind</h3>
+                </div>
+                <div class="intro-text">
+                    <p class="highlight-text">
+                        Psychology is the scientific study of mind and behavior. It examines mental processes (thoughts,
+                        feelings, motives) and actions in humans and animals, both conscious and unconscious.
+                    </p>
+                    <p>
+                        This broad discipline spans from brain function to cultural influences, seeking to explain how
+                        people think, feel, and act. By uncovering patterns in behavior and thought, psychology helps us
+                        address issues in mental health, education, and society. In fact, psychological knowledge
+                        “embraces all aspects of the human experience, from functions of the brain to actions of
+                        nations”.
+                    </p>
+                    <p>
+                        Its insights aim not only to treat mental illness but also to solve real-world problems and
+                        benefit society as a whole.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- HORIZONTAL SCROLL SECTION (THEORIES) -->
+        <section class="theories-wrapper" id="theories-pin">
+            <div class="theories-container">
+
+                <!-- Title Card -->
+                <div class="theory-card title-card">
+                    <h2>Major<br>Psychological<br>Theories</h2>
+                    <p>Foundational schools of thought offering different lenses on behavior.</p>
+                    <div class="arrow-right">→</div>
+                </div>
+
+                <!-- Theory 1: Behaviorism -->
+                <div class="theory-card" data-color="#ff7e67">
+                    <div class="card-number">01</div>
+                    <h3>Behaviorism</h3>
+                    <div class="card-icon">⚙️</div>
+                    <p>Focuses on observable behavior shaped by the environment. Pioneered by John B. Watson and B.F.
+                        Skinner.</p>
+                    <div class="card-details">
+                        <p>View learning as the result of conditioning (e.g. Pavlov’s classical and Skinner’s operant
+                            conditioning). Skinner argued that behavior is determined by rewards and punishments, with
+                            little emphasis on internal thoughts.</p>
+                    </div>
+                </div>
+
+                <!-- Theory 2: Psychoanalysis -->
+                <div class="theory-card" data-color="#72bda3">
+                    <div class="card-number">02</div>
+                    <h3>Psychoanalysis</h3>
+                    <div class="card-icon">🧊</div>
+                    <p>Founded by Sigmund Freud, emphasizing unconscious motives and early childhood experiences.</p>
+                    <div class="card-details">
+                        <p>Freud proposed structures of the mind (id, ego, superego) and concepts like defense
+                            mechanisms to explain behaviors driven by unconscious conflict.</p>
+                    </div>
+                </div>
+
+                <!-- Theory 3: Humanistic -->
+                <div class="theory-card" data-color="#a9d6e5">
+                    <div class="card-number">03</div>
+                    <h3>Humanistic</h3>
+                    <div class="card-icon">🌱</div>
+                    <p>Developed by Carl Rogers and Abraham Maslow, viewing people as inherently good.</p>
+                    <div class="card-details">
+                        <p>Stresses free will, personal growth, and positive human potential. Includes client-centered
+                            therapy and the hierarchy of needs, highlighting empathy and self-actualization.</p>
+                    </div>
+                </div>
+
+                <!-- Theory 4: Cognitive -->
+                <div class="theory-card" data-color="#ffc8dd">
+                    <div class="card-number">04</div>
+                    <h3>Cognitive</h3>
+                    <div class="card-icon">🧠</div>
+                    <p>Studies internal mental processes: thinking, memory, language.</p>
+                    <div class="card-details">
+                        <p>Reaction to behaviorism. Jean Piaget’s work on cognitive development and Albert Bandura’s
+                            social cognitive theory (learning by observing) are key pillars.</p>
+                    </div>
+                </div>
+
+                <!-- Theory 5: Biological -->
+                <div class="theory-card" data-color="#e2afff">
+                    <div class="card-number">05</div>
+                    <h3>Biological</h3>
+                    <div class="card-icon">🧬</div>
+                    <p>Links biological processes to behavior (Biopsychology).</p>
+                    <div class="card-details">
+                        <p>Examines how the brain, genes, hormones (e.g., dopamine, serotonin), and neurotransmitters
+                            influence thoughts, mood, and decision-making.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONCLUSION -->
+        <section class="conclusion">
+            <div class="container">
+                <p class="large-text">
+                    These theories have shaped modern psychology. Each perspective highlights different causes of
+                    behavior, but together they offer a more complete picture of human psychology.
+                </p>
+            </div>
+        </section>
+
+        <!-- AUTHOR / FOOTER -->
+        <section class="author" id="author">
+            <div class="author-content">
+                <h2>About the Author</h2>
+                <div class="author-card">
+                    <div class="author-img-placeholder">S.V</div>
+                    <div class="author-info">
+                        <h3>S.Chaitra</h3>
+                        <p class="role">Web Developer & AI/ML Developer</p>
+                        <p class="bio">"This blog is made with advance UI/UX Design , also with scroll story teller and while exploring new web design techniques."</p>
+                    </div>
+                </div>
+                <footer>
+                    <p>&copy; 2026 Blog Post Project. All rights reserved.</p>
+                </footer>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
